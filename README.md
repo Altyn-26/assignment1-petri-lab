@@ -15,6 +15,7 @@ java -cp out PetriTests
 ![Main 2](docs/screenshots/main2.png)
 ![Main 3](docs/screenshots/main3.png)
 ![Tests](docs/screenshots/tests.png)
+![Class diagram](docs/classes.png)
 
 ## 4. Questions
 **Why is there no setter for species, energy and generation?**
