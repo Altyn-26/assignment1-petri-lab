@@ -34,4 +34,4 @@ These values must follow the rules of the game, so nobody can just set them from
 My `Main.java` file was not saved, so it was empty on disk. The program showed the error "Could not find or load main class Main". I fixed it by saving the file (Cmd + S) and pasting the code again, then it compiled and ran.
 
 ## 5. AI use
-I used Claude (Anthropic) as a helper. It helped me with the code (Microbe, PetriDish), the class diagram and the README structure, and it also helped me when problems appeared, for example with saving files, setting up the IDE and running the program. I ran and tested everything myself, took the screenshots and wrote the answers in section 4 in my own words.
+I used AI as a teacher, i had problems with saving some pictures in correctly order and some problems while uploading it to the GitHub. 
